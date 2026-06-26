@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak | SMK Negeri 1 Harapan Bangsa</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">SB</span>
+          <span>
+            <strong>SMK Negeri 1</strong>
+            <small>Harapan Bangsa</small>
+          </span>
+        </a>
+        <button class="menu-toggle" aria-label="Buka menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="about.html">Profil</a>
+          <a href="programs.html">Program</a>
+          <a href="news.html">Berita</a>
+          <a href="contact.html" class="active">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Hubungi kami</p>
+          <h1>Informasi pendaftaran, fasilitas, dan kerja sama bisa langsung kami sampaikan</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="card">
+            <h3>Alamat sekolah</h3>
+            <p>Jl. Pendidikan No. 12, Kota Cerah, Indonesia</p>
+            <p>Telepon: (021) 555-0101</p>
+            <p>Email: info@smkharapan.sch.id</p>
+          </div>
+          <form class="card form-card" id="contactForm">
+            <label>
+              Nama
+              <input type="text" name="name" placeholder="Nama lengkap" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Alamat email" required />
+            </label>
+            <label>
+              Pesan
+              <textarea name="message" rows="5" placeholder="Tuliskan pertanyaan Anda" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Kirim pesan</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-wrap">
+        <div>
+          <h3>SMK Negeri 1 Harapan Bangsa</h3>
+          <p>Jl. Pendidikan No. 12, Kota Cerah, Indonesia</p>
+        </div>
+        <div>
+          <p>Email: info@smkharapan.sch.id</p>
+          <p>Telepon: (021) 555-0101</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
